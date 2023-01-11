@@ -34,3 +34,6 @@ Description: "Example of Patient"
 * name.given[0] = "Adam"  
 * gender = #male  
 * birthDate = "1962-02-05"  
+  
+_PS: Il faut remplacer le point devant chaque attribut par *_  
+
