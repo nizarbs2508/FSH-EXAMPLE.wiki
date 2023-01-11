@@ -25,4 +25,4 @@ Description: "Example of Patient"
 * communication.language = urn:ietf:bcp:47#en-US "English (Region=United States)"  
 * communication.language.text = "English"  
 
-_**PS: Il faut remplacer le point devant chaque attribut par ***_
+_PS: Il faut remplacer le point devant chaque attribut par *_
