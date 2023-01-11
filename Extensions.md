@@ -30,6 +30,37 @@ Description: "Dose delivered to a body structure divided into a number of fracti
     "Number of Fractions Delivered",  
     "The number of fractions delivered to this volume.")  
 
-
+// This rule set limits the application of an extension to the given path  
+RuleSet: ExtensionContext(path)  
+* ^context[+].type = #element  
+* ^context[=].expression = "{path}"  
   
+// The strings defined for short and definition should not be quoted, and any comma must be escaped with a backslash.  
+RuleSet: DocumentExtension(path, short, definition)  
+* extension[{path}] ^short = {short}  
+* extension[{path}] ^definition = {definition}  
+  
+Alias: UCUM = http://unitsofmeasure.org  
+  
+## Extensions simple  
+  
+Extension: Laterality  
+Description: "Body side of a body location."  
+* value[x] only CodeableConcept  
+* value[x] from http://hl7.org/fhir/ValueSet/bodysite-laterality (required)  
+  
+Extension: TherapySessionsCompleted  
+Id:        therapy-sessions-completed  
+Title:     "Therapy Sessions Completed"  
+Description: "The number of sessions of some therapy."  
+// Limit the context to Procedures -- Also see Rule Sets for a context-setting rule set  
+* ^context[+].type = #element  
+* ^context[=].expression = "Procedure"  
+* value[x] only unsignedInt  // 0 or more  
+  
+Extension: RelatedCondition  
+Id:        related-condition  
+Title:    "Condition related to the current resource"  
+Description: "The resource has an unspecified relationship with a Condition."  
+* value[x] only Reference(Condition)    
   
