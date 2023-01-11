@@ -77,3 +77,5 @@ Description: "Example of a profile for deceased patients sharing common constrai
   
 * insert CommonPatientConstraints  
 * deceased[x] only dateTime  
+  
+_PS: Il faut remplacer le point devant chaque attribut par *_
