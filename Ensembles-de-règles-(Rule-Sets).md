@@ -274,3 +274,5 @@ Parent: Observation
 * code = LNC#21907-1 // Distant metastases.clinical [Class] Cancer  
   
 Alias:   LNC = http://loinc.org  
+  
+_PS: Il faut remplacer le point devant chaque attribut par *_
