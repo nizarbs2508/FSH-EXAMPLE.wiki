@@ -2,9 +2,7 @@ Alias (Aliases)
 Code système (Code Systems)    
 Extensions  
 Instances  
-Invariants  
-Mappages (Mappings)    
-Paths  
+Invariants   
 Profils (Profiles)  
 Ensembles de règles (Rule Sets)    
 Règles (Rules)    
