@@ -1,11 +1,9 @@
-## Systèmes de codes locaux  
+## Systèmes codes locaux  
 
 CodeSystem: LymphNodeCS  
 Id:         lymph-node-cs  
 Title:     "Lymph node code system"  
-Description: "Lymph node terms that could not be found in standard sources such as SNOMED CT."  
-  
-
+Description: "Lymph node terms that could not be found in standard sources such as SNOMED CT."    
 * ^url =  http://terminology.hl7.org/CodeSystem/lymphnodes  
 * #LN_AX_L1  
     "Level 1 Axillary Lymph Nodes"  
