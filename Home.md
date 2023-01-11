@@ -1,11 +1,12 @@
-Aliases  
-Code Systems  
+Alias (Aliases)    
+Code système (Code Systems)    
 Extensions  
 Instances  
 Invariants  
-Mappings  
+Mappages (Mappings)    
 Paths  
-Profiles  
-Rule Sets  
-Rules  
-Value Sets  
+Profils (Profiles)  
+Ensembles de règles (Rule Sets)    
+Règles (Rules)    
+Ensembles de valeurs (Value Sets)  
+  
