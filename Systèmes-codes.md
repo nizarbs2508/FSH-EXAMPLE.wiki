@@ -35,5 +35,5 @@ Description: "Example of Patient"
 * gender = #male  
 * birthDate = "1962-02-05"  
   
-_PS: Il faut remplacer le point devant chaque attribut par *_  
+## PS: Il faut remplacer le point devant chaque attribut par *
 
