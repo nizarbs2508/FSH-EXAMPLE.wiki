@@ -34,8 +34,7 @@ Description: "Example of Patient"
 \* name.given[0] = "Adam"  
 \* gender = #male  
 \* birthDate = "1962-02-05"  
-  
-## PS: Il faut remplacer le point devant chaque attribut par *  
+   
   
 [![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Alias)
 [![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Extensions)
