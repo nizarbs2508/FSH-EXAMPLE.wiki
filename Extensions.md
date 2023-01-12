@@ -66,7 +66,7 @@ Description: "The resource has an unspecified relationship with a Condition."
   
 ## PS: Il faut remplacer le point devant chaque attribut par *  
   
-[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Syst%C3%A8mes-codes)
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Codes-systemes)
 [![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Instance)
  
   
