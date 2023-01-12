@@ -4,8 +4,8 @@ CodeSystem: LymphNodeCS
 Id:         lymph-node-cs  
 Title:     "Lymph node code system"  
 Description: "Lymph node terms that could not be found in standard sources such as SNOMED CT."    
-* ^url =  http://terminology.hl7.org/CodeSystem/lymphnodes  
-* #LN_AX_L1  
+ * ^url =  http://terminology.hl7.org/CodeSystem/lymphnodes  
+ * #LN_AX_L1  
     "Level 1 Axillary Lymph Nodes"  
     "Level 1 is the bottom level, below the lower edge of the pectoralis minor muscle."  
 * #LN_Ax_L2  
