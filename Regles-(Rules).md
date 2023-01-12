@@ -59,4 +59,7 @@ RuleSet: MustSupportOnReference(path, refIndex)
 * {path} ^type[0].targetProfile[{refIndex}].extension[0].url = "http://hl7.org/fhir/StructureDefinition/elementdefinition-type-must-support"  
 * {path} ^type[0].targetProfile[{refIndex}].extension[0].valueBoolean = true  
     
-## PS : Il faut remplacer le point devant chaque attribut par *
+## PS : Il faut remplacer le point devant chaque attribut par *  
+  
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-regles-(Rule-Sets))
+[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-valeurs-(Value-Sets))
