@@ -1146,5 +1146,5 @@ Alias:   $VitalSign = http://hl7.org/fhir/StructureDefinition/vitalsigns
 Alias:   $USCoreBirthSex = http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex  
 Alias:   $USCoreRace = http://hl7.org/fhir/us/core/StructureDefinition/us-core-race  
   
-[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki)
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Introduction)
 [![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Codes-systemes)
