@@ -127,7 +127,7 @@ Description: "The purpose of a treatment."
   
 Alias: SCT = http://snomed.info/sct  
   
-## Set Short and Definition  
+## Short and Definition  
 // The strings defined for short and definition should not be quoted, and any comma must be escaped with a backslash.  
 RuleSet: ShortAndDefinition(path, short, definition)  
 * {path} ^short = "{short}"  
