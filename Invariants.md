@@ -38,4 +38,4 @@ Description: "Length SHOULD be <50 for data minimization."
 Expression:  "$this.length() < 50')"  
 Severity:    #warning  
   
-_PS: Il faut remplacer le point devant chaque attribut par *_
+## PS: Il faut remplacer le point devant chaque attribut par *
