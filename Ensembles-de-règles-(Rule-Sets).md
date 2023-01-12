@@ -275,4 +275,4 @@ Parent: Observation
   
 Alias:   LNC = http://loinc.org  
   
-_PS: Il faut remplacer le point devant chaque attribut par *_
+# PS: Il faut remplacer le point devant chaque attribut par *
