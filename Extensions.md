@@ -64,6 +64,9 @@ Title:    "Condition related to the current resource"
 Description: "The resource has an unspecified relationship with a Condition."  
 * value[x] only Reference(Condition)   
   
-## PS: Il faut remplacer le point devant chaque attribut par *
+## PS: Il faut remplacer le point devant chaque attribut par *  
+  
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Syst%C3%A8mes-codes)
+[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Instance)
  
   
