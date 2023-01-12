@@ -96,3 +96,4 @@ Description: "Indicates the dominant hand."
 * include codes from system SCT where concept is-a #64940007 "Handedness finding (finding)"  
 * exclude SCT#709880000 "Unknown handedness (finding)"  
   
+## PS : Il faut remplacer le point devant chaque attribut par *
