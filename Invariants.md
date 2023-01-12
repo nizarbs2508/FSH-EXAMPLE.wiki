@@ -38,4 +38,7 @@ Description: "Length SHOULD be <50 for data minimization."
 Expression:  "$this.length() < 50')"  
 Severity:    #warning  
   
-## PS: Il faut remplacer le point devant chaque attribut par *
+## PS: Il faut remplacer le point devant chaque attribut par *  
+  
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Instance)
+[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Profils)
