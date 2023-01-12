@@ -7,3 +7,14 @@ L'exemple FSH se trouve à l'adresse suivante :
 L'exemple JSON se trouve à l'adresse suivante :  
   
 [Exemple JSON](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Patient-example.json)
+  
+## FSH (1 Extension)  
+L'exemple FSH se trouve à l'adresse suivante : 
+
+[Exemple FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/FSH-soa-arm-status.fsh)
+
+## JSON (1 Extension)    
+L'exemple JSON se trouve à l'adresse suivante :  
+  
+[Exemple JSON](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/StructureDefinition-soa-arm-status.json)  
+
