@@ -81,4 +81,4 @@ Description: "Example of a profile for deceased patients sharing common constrai
 ## PS: Il faut remplacer le point devant chaque attribut par *  
   
 [![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Invariants)
-[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-r%C3%A8gles-(Rule-Sets))
+[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-regles-(Rule-Sets))
