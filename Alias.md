@@ -1147,4 +1147,4 @@ Alias:   $USCoreBirthSex = http://hl7.org/fhir/us/core/StructureDefinition/us-co
 Alias:   $USCoreRace = http://hl7.org/fhir/us/core/StructureDefinition/us-core-race  
   
 [![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki)
-[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Codes-syst%C3%A8mes)
+[![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Codes-systemes)
