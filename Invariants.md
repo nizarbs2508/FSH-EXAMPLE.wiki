@@ -10,8 +10,8 @@ Parent:   MedicationAdministration
 Id:       medication-administration-with-reason  
 Title:    "Medication Administration With Reason Required"  
 Description:    "The reason for this medication administration must be documented using a code or a reference, or both."  
-* obeys reason-required  
-* reasonCode and reasonReference MS  
+\* obeys reason-required  
+\* reasonCode and reasonReference MS  
   
 Invariant:  reason-required  
 Description: "Either reasonCode or reasonReference MUST be populated"  
@@ -29,16 +29,14 @@ Parent:   MedicationAdministration
 Id:       medication-administration-exactly-one-reason  
 Title:    "Medication Administration With Required Reason"  
 Description:    "The reason for this medication administration must be documented using a code or a reference, but not both."  
-* obeys exactly-one-reason-required  
-* reasonCode and reasonReference MS  
+\* obeys exactly-one-reason-required  
+\* reasonCode and reasonReference MS  
   
 ## Invariant : longueur de chaîne  
 Invariant:   should-be-under-50-chars  
 Description: "Length SHOULD be <50 for data minimization."  
 Expression:  "$this.length() < 50')"  
-Severity:    #warning  
-  
-## PS: Il faut remplacer le point devant chaque attribut par *  
+Severity:    #warning    
   
 [![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Instance)
 [![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Profils)
