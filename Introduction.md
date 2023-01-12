@@ -1,0 +1,1 @@
+Dans ce chapitre nous allons présenter plusieurs exemples FSH (alias, codes systèmes, extensions, instances, invariants, profils, rule sets, rules, value sets) et on va finir par donner plusieurs exemples de conversion JSON-FSH.
