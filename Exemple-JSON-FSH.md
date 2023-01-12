@@ -1,6 +1,5 @@
 ## FSH
 
-
 |Instance: example|
 |:----|
 |InstanceOf: Patient|
@@ -71,169 +70,15 @@
   
 ## JSON  
   
-  
-{
-  "resourceType": "Patient",
-  "id": "example",
-  "text": {
-    "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\"><b>Jim </b> male, DoB: 1974-12-25 ( Medical record number: 12345 (use: USUAL, period: 2001-05-06 --&gt; (ongoing)))</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Record is active\">Active:</td><td>true</td><td style=\"background-color: #f3f5da\" title=\"Known status of Patient\">Deceased:</td><td colspan=\"3\">false</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Alternate names (see the one above)\">Alt Names:</td><td colspan=\"3\"><ul><li>Peter James Chalmers (OFFICIAL)</li><li>Peter James Windsor (MAIDEN)</li></ul></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Ways to contact the Patient\">Contact Details:</td><td colspan=\"3\"><ul><li>-unknown-(HOME)</li><li>ph: (03) 5555 6473(WORK)</li><li>ph: (03) 3410 5613(MOBILE)</li><li>ph: (03) 5555 8834(OLD)</li><li>534 Erewhon St PeasantVille, Rainbow, Vic  3999(HOME)</li></ul></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Nominated Contact: Next-of-Kin\">Next-of-Kin:</td><td colspan=\"3\"><ul><li>Bénédicte du Marché  (female)</li><li>534 Erewhon St PleasantVille Vic 3999 (HOME)</li><li><a href=\"tel:+33(237)998327\">+33 (237) 998327</a></li><li>Valid Period: 2012 --&gt; (ongoing)</li></ul></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Patient Links\">Links:</td><td colspan=\"3\"><ul><li>Managing Organization: <a href=\"organization-example-gastro.html\">Organization/1</a> &quot;Gastroenterology&quot;</li></ul></td></tr></table></div>"
-  },
-  "identifier": [
-    {
-      "use": "usual",
-      "type": {
-        "coding": [
-          {
-            "system": "http://terminology.hl7.org/CodeSystem/v2-0203",
-            "code": "MR"
-          }
-        ]
-      },
-      "system": "urn:oid:1.2.36.146.595.217.0.1",
-      "value": "12345",
-      "period": {
-        "start": "2001-05-06"
-      },
-      "assigner": {
-        "display": "Acme Healthcare"
-      }
-    }
-  ],
-  "active": true,
-  "name": [
-    {
-      "use": "official",
-      "family": "Chalmers",
-      "given": [
-        "Peter",
-        "James"
-      ]
-    },
-    {
-      "use": "usual",
-      "given": [
-        "Jim"
-      ]
-    },
-    {
-      "use": "maiden",
-      "family": "Windsor",
-      "given": [
-        "Peter",
-        "James"
-      ],
-      "period": {
-        "end": "2002"
-      }
-    }
-  ],
-  "telecom": [
-    {
-      "use": "home"
-    },
-    {
-      "system": "phone",
-      "value": "(03) 5555 6473",
-      "use": "work",
-      "rank": 1
-    },
-    {
-      "system": "phone",
-      "value": "(03) 3410 5613",
-      "use": "mobile",
-      "rank": 2
-    },
-    {
-      "system": "phone",
-      "value": "(03) 5555 8834",
-      "use": "old",
-      "period": {
-        "end": "2014"
-      }
-    }
-  ],
-  "gender": "male",
-  "birthDate": "1974-12-25",
-  "_birthDate": {
-    "extension": [
-      {
-        "url": "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
-        "valueDateTime": "1974-12-25T14:35:45-05:00"
-      }
-    ]
-  },
-  "deceasedBoolean": false,
-  "address": [
-    {
-      "use": "home",
-      "type": "both",
-      "text": "534 Erewhon St PeasantVille, Rainbow, Vic  3999",
-      "line": [
-        "534 Erewhon St"
-      ],
-      "city": "PleasantVille",
-      "district": "Rainbow",
-      "state": "Vic",
-      "postalCode": "3999",
-      "period": {
-        "start": "1974-12-25"
-      }
-    }
-  ],
-  "contact": [
-    {
-      "relationship": [
-        {
-          "coding": [
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/v2-0131",
-              "code": "N"
-            }
-          ]
-        }
-      ],
-      "name": {
-        "family": "du Marché",
-        "_family": {
-          "extension": [
-            {
-              "url": "http://hl7.org/fhir/StructureDefinition/humanname-own-prefix",
-              "valueString": "VV"
-            }
-          ]
-        },
-        "given": [
-          "Bénédicte"
-        ]
-      },
-      "telecom": [
-        {
-          "system": "phone",
-          "value": "+33 (237) 998327"
-        }
-      ],
-      "address": {
-        "use": "home",
-        "type": "both",
-        "line": [
-          "534 Erewhon St"
-        ],
-        "city": "PleasantVille",
-        "district": "Rainbow",
-        "state": "Vic",
-        "postalCode": "3999",
-        "period": {
-          "start": "1974-12-25"
-        }
-      },
-      "gender": "female",
-      "period": {
-        "start": "2012"
-      }
-    }
-  ],
-  "managingOrganization": {
-    "reference": "Organization/1"
-  }
-}
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|resourceType|id|text| |identifier| | | | | | |active|name| | | |telecom| | | | |gender|birthDate|_birthDate| |deceasedBoolean|address| | | | | | | | |contact| | | | | | | | | | | | | | | | | |managingOrganization|
+| | |status|div|use|type| |system|value|period|assigner| |use|family|given|period|use|system|value|rank|period| | |extension| | |use|type|text|line|city|district|state|postalCode|period|relationship| |name| | | |telecom| |address| | | | | | | |gender|period|reference|
+| | | | | |coding| | | |start|display| | | | |end| | | | |end| | |url|valueDateTime| | | | | | | | | |start|coding| |family|_family| |given|system|value|use|type|line|city|district|state|postalCode|period| |start| |
+| | | | | |system|code| | | | | | | | | | | | | | | | | | | | | | | | | | | | |system|code| |extension| | | | | | | | | | | |start| | | |
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |url|valueString| | | | | | | | | | | | | | |
+|Patient|example|generated|&lt;div xmlns="http://www.w3.org/1999/xhtml"&gt;&lt;p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;"&gt;&lt;b&gt;Jim &lt;/b&gt; male, DoB: 1974-12-25 ( Medical record number: 12345 (use: USUAL, period: 2001-05-06 --&gt; (ongoing)))&lt;/p&gt;&lt;hr/&gt;&lt;table class="grid"&gt;&lt;tr&gt;&lt;td style="background-color: #f3f5da" title="Record is active"&gt;Active:&lt;/td&gt;&lt;td&gt;true&lt;/td&gt;&lt;td style="background-color: #f3f5da" title="Known status of Patient"&gt;Deceased:&lt;/td&gt;&lt;td colspan="3"&gt;false&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style="background-color: #f3f5da" title="Alternate names (see the one above)"&gt;Alt Names:&lt;/td&gt;&lt;td colspan="3"&gt;&lt;ul&gt;&lt;li&gt;Peter James Chalmers (OFFICIAL)&lt;/li&gt;&lt;li&gt;Peter James Windsor (MAIDEN)&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style="background-color: #f3f5da" title="Ways to contact the Patient"&gt;Contact Details:&lt;/td&gt;&lt;td colspan="3"&gt;&lt;ul&gt;&lt;li&gt;-unknown-(HOME)&lt;/li&gt;&lt;li&gt;ph: (03) 5555 6473(WORK)&lt;/li&gt;&lt;li&gt;ph: (03) 3410 5613(MOBILE)&lt;/li&gt;&lt;li&gt;ph: (03) 5555 8834(OLD)&lt;/li&gt;&lt;li&gt;534 Erewhon St PeasantVille, Rainbow, Vic  3999(HOME)&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style="background-color: #f3f5da" title="Nominated Contact: Next-of-Kin"&gt;Next-of-Kin:&lt;/td&gt;&lt;td colspan="3"&gt;&lt;ul&gt;&lt;li&gt;Bénédicte du Marché  (female)&lt;/li&gt;&lt;li&gt;534 Erewhon St PleasantVille Vic 3999 (HOME)&lt;/li&gt;&lt;li&gt;&lt;a href="tel:+33(237)998327"&gt;+33 (237) 998327&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Valid Period: 2012 --&gt; (ongoing)&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style="background-color: #f3f5da" title="Patient Links"&gt;Links:&lt;/td&gt;&lt;td colspan="3"&gt;&lt;ul&gt;&lt;li&gt;Managing Organization: &lt;a href="organization-example-gastro.html"&gt;Organization/1&lt;/a&gt; "Gastroenterology"&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;|usual|http://terminology.hl7.org/CodeSystem/v2-0203|MR|urn:oid:1.2.36.146.595.217.0.1|12345|2001-05-06|Acme Healthcare|TRUE|official|Chalmers|Peter| |home| | | | |male|1974-12-25|http://hl7.org/fhir/StructureDefinition/patient-birthTime|1974-12-25T14:35:45-05:00|FALSE|home|both|534 Erewhon St PeasantVille, Rainbow, Vic  3999|534 Erewhon St|PleasantVille|Rainbow|Vic|3999|1974-12-25|http://terminology.hl7.org/CodeSystem/v2-0131|N|du Marché|http://hl7.org/fhir/StructureDefinition/humanname-own-prefix|VV|Bénédicte|phone|+33 (237) 998327|home|both|534 Erewhon St|PleasantVille|Rainbow|Vic|3999|1974-12-25|female|2012|Organization/1|
+| | | | | | | | | | | | | | |James| |work|phone|(03) 5555 6473|1| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| | | | | | | | | | | | |usual| |Jim| |mobile|phone|(03) 3410 5613|2| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| | | | | | | | | | | | |maiden|Windsor|Peter|2002|old|phone|(03) 5555 8834| |2014| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |James| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |
