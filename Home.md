@@ -8,7 +8,7 @@
 [Ensembles de règles (Rule Sets)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-regles-(Rule-Sets))  
 [Règles (Rules)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Regles-(Rules))      
 [Ensembles de valeurs (Value Sets)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-valeurs-(Value-Sets))  
-[Exemple JSON/FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-JSON-FSH)  
+[Exemples JSON/FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-JSON-FSH)  
   
   
   
