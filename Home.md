@@ -21,6 +21,8 @@
 [Exemple Observation heart rate](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-heart-rate)  
 [Exemple Observation mbp](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-mbp)  
 [Exemple Observation satO2](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-satO2)  
+[Exemple Observation vitals panel](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-vitals-panel)  
+
 
   
   
