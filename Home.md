@@ -47,6 +47,8 @@
 [Exemple Metadata pointing at a Composition](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Metadata-pointing-at-a-Composition)  
 [Exemple Metadata pointing at a FHIR Document Bundle](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Metadata-pointing-at-a-FHIR-Document-Bundle)  
 [Exemple Basic Image Selection](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Basic-Image-Selection)  
+[Exemple ImagingStudy](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ImagingStudy)  
+
 
 
 
