@@ -32,6 +32,8 @@
 [Exemple Imaging](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Imaging)  
 [Exemple Anatomic pathology report](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Anatomic-pathology-report)  
 [Exemple Narrative anatomic pathology report](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Narrative-anatomic-pathology-report)  
+[Exemple Complex Micro Isolate and Sensitivities](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Complex-Micro-Isolate-and-Sensitivities)  
+
 
 
 
