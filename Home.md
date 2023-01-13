@@ -41,6 +41,8 @@
 [Exemple ServiceRequest myringotomy](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ServiceRequest-myringotomy)  
 [Exemple DocumentReference](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference)  
 [Exemple XSD](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-XSD)  
+[Exemple DocumentReference diagram](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference-diagram)  
+
 
 
 
