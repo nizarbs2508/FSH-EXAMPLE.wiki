@@ -24,6 +24,8 @@
 [Exemple Observation vitals panel](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-vitals-panel)  
 [Exemple Observation abdo tender](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-abdo-tender)  
 [Exemple Observation clinical gender](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-clinical-gender)  
+[Exemple Observation eye color](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-eye-color)  
+
 
 
 
