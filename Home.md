@@ -23,6 +23,7 @@
 [Exemple Observation satO2](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-satO2)  
 [Exemple Observation vitals panel](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-vitals-panel)  
 [Exemple Observation abdo tender](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-abdo-tender)  
+[Exemple Observation clinical gender](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-clinical-gender)  
 
 
 
