@@ -8,7 +8,7 @@
 [Ensembles de règles (Rule Sets)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-regles-(Rule-Sets))  
 [Règles (Rules)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Regles-(Rules))      
 [Ensembles de valeurs (Value Sets)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-valeurs-(Value-Sets))  
-[Exemples JSON/FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-JSON-FSH)  
+[Exemple Observation blood pressure cancel](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-blood-pressure-cancel)  
   
   
   
