@@ -11,6 +11,10 @@
 [Exemple Observation blood pressure cancel](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-blood-pressure-cancel)  
 [Exemple Observation blood pressure dar](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-blood-pressure-dar)  
 [Exemple Observation blood pressure](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Observation-blood-pressure)    
+[Exemple Observation bmi using related](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-bmi-using-related)  
+  
+  
+
   
   
 [![suivant.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/right.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Alias)
