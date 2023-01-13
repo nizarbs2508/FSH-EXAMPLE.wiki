@@ -53,6 +53,8 @@
 [Exemple Specimen](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Specimen)  
 [Exemple Serum Specimen](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Serum-Specimen)  
 [Exemple BodyStructure fetus](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-BodyStructure-fetus)  
+[Exemple BodyStructure tumor](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-BodyStructure-tumor)  
+  
 
 
 
