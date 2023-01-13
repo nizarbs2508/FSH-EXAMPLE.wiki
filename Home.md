@@ -12,6 +12,7 @@
 [Exemple Observation blood pressure dar](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-blood-pressure-dar)  
 [Exemple Observation blood pressure](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Observation-blood-pressure)    
 [Exemple Observation bmi using related](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-bmi-using-related)  
+[Exemple Observation bmi](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-bmi)
   
   
 
