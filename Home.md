@@ -26,6 +26,7 @@
 [Exemple Observation clinical gender](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-clinical-gender)  
 [Exemple Observation eye color](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-eye-color)  
 [Exemple Observation map sitting](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-map-sitting)  
+[Exemple Observation secondsmoke](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-secondsmoke)
 
 
 
