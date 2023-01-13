@@ -37,6 +37,8 @@
 [Exemple Showing use of supportingInfo](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Showing-use-of-supportingInfo)  
 [Exemple ServiceRequest](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ServiceRequest)  
 [Exemple ServiceRequest subrequest](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ServiceRequest-subrequest)  
+[Exemple ServiceRequest Patient Education](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ServiceRequest-Patient-Education)  
+
 
 
 
