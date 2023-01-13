@@ -30,6 +30,8 @@
 [Exemple Observation vomiting](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-vomiting)  
 [Exemple Lab Report](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Lab-Report)  
 [Exemple Imaging](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Imaging)  
+[Exemple Anatomic pathology report](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Anatomic-pathology-report)  
+
 
 
 
