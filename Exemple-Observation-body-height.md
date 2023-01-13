@@ -1,0 +1,13 @@
+## FSH  
+L'exemple FSH se trouve à l'adresse suivante : 
+
+[Exemple FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Observation-body-height/FSH.fsh)  
+
+## JSON  
+L'exemple JSON se trouve à l'adresse suivante :  
+  
+[Exemple JSON](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Observation-body-height/Observation-body-height.json)  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/images/left.png)](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Ensembles-de-valeurs-(Value-Sets))
+
