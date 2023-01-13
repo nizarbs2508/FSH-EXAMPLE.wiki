@@ -42,6 +42,8 @@
 [Exemple DocumentReference](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference)  
 [Exemple XSD](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-XSD)  
 [Exemple DocumentReference diagram](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference-diagram)  
+[Exemple DocumentReference xray](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference-xray)  
+
 
 
 
