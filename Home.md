@@ -29,6 +29,8 @@
 [Exemple Observation secondsmoke](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-secondsmoke)  
 [Exemple Observation vomiting](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Observation-vomiting)  
 [Exemple Lab Report](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Lab-Report)  
+[Exemple Imaging](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Imaging)  
+
 
 
 
