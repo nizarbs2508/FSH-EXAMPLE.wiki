@@ -1,9 +1,9 @@
 ## FSH  
 L'exemple FSH se trouve à l'adresse suivante : 
 
-[Exemple FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Narrative%20anatomic%20pathology%20report/FSH.fsh)  
+[Exemple FSH](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Complex%20Micro%20Isolate%20and%20Sensitivities/FSH.fsh)  
 
 ## JSON  
 L'exemple JSON se trouve à l'adresse suivante :  
   
-[Exemple JSON](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Narrative%20anatomic%20pathology%20report/DiagnosticReport-pap.json)  
+[Exemple JSON](https://github.com/nizarbs2508/FSH-EXAMPLE/blob/main/File/Complex%20Micro%20Isolate%20and%20Sensitivities/Bundle-micro.json)  
