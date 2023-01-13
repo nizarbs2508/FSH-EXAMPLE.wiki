@@ -51,6 +51,8 @@
 [Exemple XR imaging study with full elements](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-XR-imaging-study-with-full-elements)  
 [Exemple Simple sequence](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Simple-sequence)  
 [Exemple Specimen](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Specimen)  
+[Exemple Serum Specimen](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Serum-Specimen)  
+
 
 
 
