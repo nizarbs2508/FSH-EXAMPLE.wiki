@@ -49,6 +49,8 @@
 [Exemple Basic Image Selection](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Basic-Image-Selection)  
 [Exemple ImagingStudy](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-ImagingStudy)  
 [Exemple XR imaging study with full elements](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-XR-imaging-study-with-full-elements)  
+[Exemple Simple sequence](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Simple-sequence)  
+
 
 
 
