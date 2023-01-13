@@ -45,6 +45,8 @@
 [Exemple DocumentReference xray](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-DocumentReference-xray)  
 [Exemple XDS Comprehensive metadata](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-XDS-Comprehensive-metadata)  
 [Exemple Metadata pointing at a Composition](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Metadata-pointing-at-a-Composition)  
+[Exemple Metadata pointing at a FHIR Document Bundle](https://github.com/nizarbs2508/FSH-EXAMPLE/wiki/Exemple-Metadata-pointing-at-a-FHIR-Document-Bundle)  
+
 
 
 
